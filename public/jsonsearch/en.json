@@ -1,0 +1,387 @@
+{
+  "header": {
+    "home": "Home",
+    "company": {
+      "title": "About Us",
+      "dream": "Vision and Mission",
+      "events": "Company Chronicle",
+      "partners": "Partners",
+      "honors": "Honors and Qualifications",
+      "structure": {
+        "title": "Affiliated Institutions",
+        "center": "Shanghai Superconductor Materials and System Engineering Technology Research Center",
+        "lab": "Shanghai Key Laboratory of High-Temperature Superconducting Materials and Applications",
+        "tech": "Hefei Aijun Magnetic Technology Co., Ltd.",
+        "materials": "Hefei Shangchao Materials Technology Co., Ltd."
+      }
+    },
+    "applications": {
+      "title": "Application Scenarios",
+      "magnetic": "Magnet Applications",
+      "nuclear": "Controlled Nuclear Fusion",
+      "power": "Superconducting Power"
+    },
+    "products": {
+      "title": "Products and Technical Services",
+      "tape": "Second Generation High-Temperature Superconducting Tape",
+      "performance": "Tape Performance Introduction",
+      "advantages": {
+        "title": "Core Advantages",
+        "tech": "Technology and Process",
+        "equipment": "Independent Equipment",
+        "quality": "Quality Control",
+        "support": "Delivery Capability"
+      },
+      "service": "Technical Services"
+    },
+    "news": {
+      "title": "Company News",
+      "company": "Company News",
+      "downloads": "Downloads"
+    },
+    "contact": {
+      "title": "Contact Us",
+      "recruit": "recruit",
+      "postdoc": "Postdoctoral Station",
+      "info": "Contact Information"
+    }
+  },
+  "buttons": {
+    "language": "CN",
+    "search": "Search"
+  },
+  "home": {
+    "accordion": {
+      "items": {
+        "company": {
+          "title": "About Us",
+          "content": "Shanghai Superconductor is a high-tech enterprise focused on the research, production, and sales of high-temperature superconducting materials. Shanghai Superconductor aims to become a leader in the global superconducting field and has grown to be one of the core suppliers of second-generation high-temperature superconducting materials worldwide."
+        },
+        "products": {
+          "title": "Application Scenarios",
+          "content": "The company’s core business covers high-temperature superconducting tapes and related technical services, with products widely used in controlled nuclear fusion, superconducting power, high-field magnets, and other cutting-edge technology fields."
+        },
+        "applications": {
+          "title": "Products and Technical Services",
+          "content": "The company’s main product is the second-generation high-temperature superconducting tape, which has broken through the upstream, midstream, and downstream industrial chains, while providing customers with a full set of high-quality products. It is one of the few manufacturers in the world capable of mass-producing and selling over a thousand kilometers of high-temperature superconducting tape annually."
+        },
+        "news": {
+          "title": "Company News",
+          "content": "Latest news, industry dynamics, and technological advancements."
+        },
+        "contact": {
+          "title": "Contact Us",
+          "content": "Contact us for more information."
+        }
+      }
+    },
+    "company": {
+      "items": {
+        "introduction": {
+          "title": "Company Introduction",
+          "content": ""
+        },
+        "dream": {
+          "title": "Vision and Mission",
+          "content": ""
+        },
+        "chronicle": {
+          "title": "Company Chronicle",
+          "content": ""
+        },
+        "partners": {
+          "title": "Partners",
+          "content": ""
+        },
+        "honors": {
+          "title": "Honors and Qualifications",
+          "content": ""
+        },
+        "structure": {
+          "title": "Affiliated Institutions",
+          "content": ""
+        }
+      }
+    },
+    "contactinfo": {
+      "title": "Contact Us",
+      "address": "Address: 781 Kangwei Road, Pudong New District, Shanghai",
+      "phone": "Phone: (Switchboard) 021-50817399 (Sales Department) 021-64056173",
+      "email": "Email:",
+      "sales": "(Sales) sales@shsctec.com",
+      "hr": "(recruit) hr@shsctec.com",
+      "inquiry": "(Inquiry) inquiry@shsctec.com",
+      "inspection": "(Anti-commercial Bribery) inspection@shsctec.com"
+    }
+  },
+  "search": {
+    "title": "Site Search",
+    "placeholder": "Please enter search keywords...",
+    "loading": "Searching...",
+    "noResults": "No relevant content found",
+    "button": "Search"
+  },
+  "pages": {
+    "company": {
+      "dream": {
+        "title": "Vision and Mission",
+        "titledetail": "Company Vision: \"Produce a product, promote progress; release an energy, change the world.\"",
+        "content": "At the entrance of the clean workshop on the first floor of Shanghai Superconductor Technology Co., Ltd., the company's vision is displayed; the first half of the vision has been enlarged into a prominent slogan, visible as soon as one enters the factory area. Dr. Zhu Jiamin, the president, deeply interprets the \"company vision\": \"In the field of electricity, leveraging the zero-resistance characteristics of high-temperature superconductors, superconducting cables and current limiters have already been put into operation, and the first half of the company vision has begun to take shape; at the same time, with the support of high-temperature superconducting materials, significant progress has also been made in the research and development of compact nuclear fusion, with many research institutions and commercial companies in developed countries and regions gradually promoting the realization of the vision to change the world. We look forward to realizing this vision soon, allowing the second half of the company vision to also become a large slogan within the factory.\" At just 37 years old, Dr. Zhu Jiamin is the company's first employee, having experienced the entire process of Shanghai Superconductor's transition from laboratory to industrialization. At Shanghai Superconductor, there are dozens of young, high-quality talents with over ten years of experience. A young team, solid technology, and leading product strength are the foundation for the company to establish itself in the global high-temperature superconducting industry.\n  --- In 2010, Shanghai designated \"high-temperature superconductors\" as a strategic emerging industry, a strategic decision that opened the path for Shanghai to lead the global high-temperature superconducting industry. Not only does it have a complete industrial chain in the field of electricity, but leading commercial companies have also emerged in future strategic industries such as nuclear fusion. On November 15, 2024, the Shanghai Municipal Commission of Economy and Information Technology, the Development and Reform Commission, the Education Commission, and the Science and Technology Commission released the \"Implementation Plan for Promoting High-Quality Development of the New Materials Industry in Shanghai (2025-2027)\", further enhancing the policy driving force for applications in important areas of high-temperature superconductors, and the entire industry has begun to accelerate from 0-1 to 1-10, 10-100.\n  --- Founded in 2011, Shanghai Superconductor holds over 80% of the domestic market share and is the core supplier and exclusive supplier of multiple \"world-first\" superconducting application projects. Currently, the company's annual production and sales have exceeded a thousand kilometers, covering multiple cutting-edge application fields such as controlled nuclear fusion, superconducting power, and high-field magnets.\n  --- In the first 13 years of development, Shanghai Superconductor received strong support from the Shanghai Municipal Party Committee and the municipal government, successfully incubating and investing in over 100 Sci-Tech Innovation Board enterprises. The Shanghai Science and Technology Venture Capital Company, a core state-owned investment platform, is an important shareholder of the company. Since 2022, more industrial investors have become new shareholders of Shanghai Superconductor, including Jingda Co., Ltd. and Sheneng Group, further improving the company's governance structure.\n  --- Shanghai Superconductor has been deeply involved in multiple \"world-first\" projects, including the large-diameter 20T strong magnetic field magnet of CFS in the United States, the first domestic 10 kV three-phase coaxial high-temperature AC superconducting cable, the first domestic 35 kV kilometer-level high-temperature superconducting cable, the world's first MW-level superconducting induction heating device, electric magnetic levitation trains, 32.35T all-superconducting magnets, 26.8T all-REBCO high-temperature superconducting magnets, and Energy Singularity Honghuang-70, receiving high recognition from domestic and foreign customers. The successful implementation of these application/demonstration projects has played a leading role and laid the foundation for Shanghai Superconductor to further expand its domestic and international markets.\n\n  --- The first round of capacity expansion for Shanghai Superconductor began at the end of 2022 and successfully operated in the third quarter of 2024, with current capacity ranking among the top in the world. Based on the success of the first round of capacity expansion, the company has initiated a second round of expansion. At this stage, the company's products are in short supply, especially against the backdrop of accelerated research and development of compact nuclear fusion based on high-temperature superconducting magnets globally. The stable mass supply of high-end products and the material support for various strategic research and development projects have become the company's goal for continuous 24-hour production.\n  --- Looking ahead, the first small step of the industry has been taken. With the hard work of professional teams in downstream application fields, the vision of using high-temperature superconducting materials to \"change the world\" may soon be realized.\n\n  ",
+        "other": {
+          "picture": {
+            "url": "/images/test2.png",
+            "alt": "Company Vision"
+          }
+        }
+      },
+      "introduction": {
+        "title": "Company Introduction",
+        "content": "Shanghai Superconductor Technology Co., Ltd. (referred to as \"Shanghai Superconductor\") is a high-tech enterprise focused on the research, production, and sales of high-temperature superconducting materials. The company's core business covers high-temperature superconducting tapes and related technical services, with products widely used in controlled nuclear fusion, superconducting power, high-field magnets, and other cutting-edge technology fields. Shanghai Superconductor aims to become a leader in the global superconducting field, relying on excellent product performance, high cost-effectiveness, and comprehensive technical services. After years of deep cultivation and development, it has grown to be one of the core suppliers of second-generation high-temperature superconducting materials globally, with annual production and sales exceeding a thousand kilometers.\n--- According to assessments by domestic authoritative institutions, the company's \"second-generation high-temperature superconducting tape has reached the advanced level of similar international products overall, with low-temperature strong field characteristics, superconducting low-resistance joints, optical fiber-embedded superconducting tapes, and monitoring technology reaching international leading levels\"; multiple international authoritative institutions have evaluated that the performance indicators of the company's tape products rank among the top 20 globally, with cost-effectiveness surpassing similar domestic and foreign products.\n--- Shanghai Superconductor closely aligns with national strategies, targeting market demands in the superconducting application field, and consistently adheres to product research and development and technological innovation. The company has undertaken multiple national and Shanghai municipal science and technology projects, including the \"National Key Research and Development Program\" and \"Major Special Projects of the Shanghai Municipal Science and Technology Commission,\" and has received special support for strategic emerging industries in Shanghai, forming an integrated business system of research, mass production, quality control, and technical services. The company is a national-level specialized and innovative \"little giant\" enterprise, a \"little giant\" cultivation enterprise in Shanghai, a \"specialized, refined, distinctive, and innovative\" small and medium-sized enterprise in Shanghai, a \"Shanghai-recognized enterprise technology center,\" a \"Shanghai patent work pilot enterprise,\" and a \"Pudong New District enterprise postdoctoral research station.\" It has established the \"Shanghai Key Laboratory of High-Temperature Superconducting Materials and Applications\" and the \"Shanghai Superconductor Materials and System Engineering Technology Research Center.\" At the same time, it is committed to breakthroughs and innovations in new technologies, having obtained over 70 independent intellectual property rights and participated in the revision of one international standard (the only institution in China involved in the cyclic comparison experiment) and has been the leading unit for two national standards and a participant in two national standards, winning honors such as the First Prize of the China Nonferrous Metals Industry Science and Technology Award, the First Prize of the China Electrotechnical Society Science and Technology Progress Award, and the First Prize of the China Electric Power Science and Technology Award.\n--- With excellent product performance and quality service, Shanghai Superconductor has established a stable and diversified high-quality customer base, providing products and services to over 180 units worldwide. Currently, the company has established close cooperative relationships with domestic and foreign enterprises and research institutions, including the Southern Power Grid, State Grid, Institute of Plasma Physics, Chinese Academy of Sciences, Institute of Electrical Engineering, Chinese Academy of Sciences, MIT, KIT, CFS, TE, RRI, Energy Singularity, and Lianchuang Superconductor. In the future, Shanghai Superconductor will continue to uphold the core concept of technological innovation, deepen the domestic market, actively explore the international market, enhance international cooperation, broaden application fields, and further promote the commercialization process of superconducting technology, contributing to the construction of a new era of superconducting technology.\n"
+      },
+      "partners": {
+        "title": "Partners",
+        "subtitle": "Strong collaboration to jointly promote the development of the high-temperature superconducting industry",
+        "content": [
+          {
+            "url": "/images/partners/中国科学院合肥物质科学研究院.jpg",
+            "alt": "Hefei Institute of Physical Science, Chinese Academy of Sciences",
+            "altdetail": "Hefei Institute of Physical Science, Chinese Academy of Sciences",
+            "desc": "Field: Superconducting Magnets, Superconducting Technology"
+          },
+          {
+            "url": "/images/partners/中国科学院电工研究所.jpg",
+            "alt": "Institute of Electrical Engineering, Chinese Academy of Sciences",
+            "altdetail": "Institute of Electrical Engineering, Chinese Academy of Sciences",
+            "desc": "Field: Superconducting Magnets, Superconducting Technology"
+          },
+          {
+            "url": "/images/partners/南方电网.jpg",
+            "alt": "Southern Power Grid",
+            "altdetail": "Southern Power Grid",
+            "desc": "Field: Superconducting Synchronous Phase Shifters, Superconducting Transformers"
+          },
+          {
+            "url": "/images/partners/能量奇点.jpg",
+            "alt": "Energy Singularity",
+            "altdetail": "Energy Singularity",
+            "desc": "Field: Controlled Nuclear Fusion Devices"
+          },
+          {
+            "url": "/images/partners/MIT.jpg",
+            "alt": "MIT",
+            "altdetail": "MIT",
+            "desc": "Field: Controlled Nuclear Fusion Magnets"
+          },
+          {
+            "url": "/images/partners/KIT.jpg",
+            "alt": "KIT",
+            "altdetail": "KIT",
+            "desc": "Field: Superconducting Magnets, CORC"
+          },
+          {
+            "url": "/images/partners/CFS.jpg",
+            "alt": "CFS",
+            "altdetail": "CFS",
+            "desc": "Field: Controlled Nuclear Fusion"
+          },
+          {
+            "url": "/images/partners/Tokamak Energy.jpg",
+            "alt": "Tokamak Energy",
+            "altdetail": "Tokamak Energy",
+            "desc": "Field: Controlled Nuclear Fusion"
+          },
+          {
+            "url": "/images/partners/江西联创光电超导应用有限公司.jpg",
+            "alt": "Jiangxi Lianchuang Optoelectronic Superconducting Applications Co., Ltd.",
+            "altdetail": "Jiangxi Lianchuang Optoelectronic Superconducting Applications Co., Ltd.",
+            "desc": "Field: Superconducting Induction Heating"
+          },
+          {
+            "url": "/images/partners/上海电缆研究所有限公司.jpg",
+            "alt": "Shanghai Cable Research Institute Co., Ltd.",
+            "altdetail": "Shanghai Cable Research Institute Co., Ltd.",
+            "desc": "Field: Superconducting Cables"
+          },
+          {
+            "url": "/images/partners/National MagLab.jpg",
+            "alt": "National MagLab",
+            "altdetail": "National MagLab",
+            "desc": "Field: High-Field Magnets, Fusion Magnets"
+          },
+          {
+            "url": "/images/partners/CERN.jpg",
+            "alt": "CERN",
+            "altdetail": "CERN",
+            "desc": "Field: Current Leads, Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/PPPL.jpg",
+            "alt": "PPPL",
+            "altdetail": "PPPL",
+            "desc": "Field: Controlled Nuclear Fusion"
+          },
+          {
+            "url": "/images/partners/RRI.jpg",
+            "alt": "RRI",
+            "altdetail": "RRI",
+            "desc": "Field: Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/CEA.jpg",
+            "alt": "CEA",
+            "altdetail": "CEA",
+            "desc": "Field: Superconducting Magnets, CORC"
+          },
+          {
+            "url": "/images/partners/中车长春轨道客车股份有限公司.jpg",
+            "alt": "CRRC Changchun Railway Vehicles Co., Ltd.",
+            "altdetail": "CRRC Changchun Railway Vehicles Co., Ltd.",
+            "desc": "Field: Superconducting Magnetic Levitation"
+          },
+          {
+            "url": "/images/partners/University of Cambridge.jpg",
+            "alt": "University of Cambridge",
+            "altdetail": "University of Cambridge",
+            "desc": "Field: MRI, Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/中国电力科学研究院有限公司.jpg",
+            "alt": "China Electric Power Research Institute Co., Ltd.",
+            "altdetail": "China Electric Power Research Institute Co., Ltd.",
+            "desc": "Field: Superconducting Current Limiters"
+          },
+          {
+            "url": "/images/partners/中天集团上海超导技术有限公司.jpg",
+            "alt": "Zhongtian Group Shanghai Superconductor Technology Co., Ltd.",
+            "altdetail": "Zhongtian Group Shanghai Superconductor Technology Co., Ltd.",
+            "desc": "Field: Superconducting Cables"
+          },
+          {
+            "url": "/images/partners/清华大学.jpg",
+            "alt": "Tsinghua University",
+            "altdetail": "Tsinghua University",
+            "desc": "Field: Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/中国科学院高能物理研究所.jpg",
+            "alt": "Institute of High Energy Physics, Chinese Academy of Sciences",
+            "altdetail": "Institute of High Energy Physics, Chinese Academy of Sciences",
+            "desc": "Field: Low-Temperature Conductors"
+          },
+          {
+            "url": "/images/partners/上海交通大学.jpg",
+            "alt": "Shanghai Jiao Tong University",
+            "altdetail": "Shanghai Jiao Tong University",
+            "desc": "Field: Superconducting Magnetic Levitation, CORC"
+          },
+          {
+            "url": "/images/partners/中国科学院近代物理研究所.jpg",
+            "alt": "Institute of Modern Physics, Chinese Academy of Sciences",
+            "altdetail": "Institute of Modern Physics, Chinese Academy of Sciences",
+            "desc": "Field: Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/陕西星环聚能科技有限公司.jpg",
+            "alt": "Shaanxi Xinghuan Fusion Technology Co., Ltd.",
+            "altdetail": "Shaanxi Xinghuan Fusion Technology Co., Ltd.",
+            "desc": "Field: Controlled Nuclear Fusion"
+          },
+          {
+            "url": "/images/partners/北京交通大学.jpg",
+            "alt": "Beijing Jiaotong University",
+            "altdetail": "Beijing Jiaotong University",
+            "desc": "Field: Superconducting Cables, Superconducting Current Limiters"
+          },
+          {
+            "url": "/images/partners/CNRS.jpg",
+            "alt": "CNRS",
+            "altdetail": "CNRS",
+            "desc": "Field: Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/PSI.jpg",
+            "alt": "PSI",
+            "altdetail": "PSI",
+            "desc": "Field: Controlled Nuclear Fusion"
+          },
+          {
+            "url": "/images/partners/ACT.jpg",
+            "alt": "ACT",
+            "altdetail": "ACT",
+            "desc": "Field: CORC"
+          },
+          {
+            "url": "/images/partners/ENEA.jpg",
+            "alt": "ENEA",
+            "altdetail": "ENEA",
+            "desc": "Field: Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/西南交通大学.jpg",
+            "alt": "Southwest Jiaotong University",
+            "altdetail": "Southwest Jiaotong University",
+            "desc": "Field: Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/华中科技大学.jpg",
+            "alt": "Huazhong University of Science and Technology",
+            "altdetail": "Huazhong University of Science and Technology",
+            "desc": "Field: Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/Airbus.jpg",
+            "alt": "Airbus",
+            "altdetail": "Airbus",
+            "desc": "Field: Superconducting Electric Aircraft"
+          },
+          {
+            "url": "/images/partners/VEIR.jpg",
+            "alt": "VEIR",
+            "altdetail": "VEIR",
+            "desc": "Field: Superconducting Cables"
+          },
+          {
+            "url": "/images/partners/Supergrid.jpg",
+            "alt": "Supergrid",
+            "altdetail": "Supergrid",
+            "desc": "Field: Superconducting Current Limiters"
+          },
+          {
+            "url": "/images/partners/上海翌曦科技发展有限公司.jpg",
+            "alt": "Shanghai Yixi Technology Development Co., Ltd.",
+            "altdetail": "Shanghai Yixi Technology Development Co., Ltd.",
+            "desc": "Field: Superconducting Magnets"
+          },
+          {
+            "url": "/images/partners/Renaissance Fusion.jpg",
+            "alt": "Renaissance Fusion",
+            "altdetail": "Renaissance Fusion",
+            "desc": "Field: Controlled Nuclear Fusion"
+          },
+          {
+            "url": "/images/partners/University of Lorraine.jpg",
+            "alt": "University of Lorraine",
+            "altdetail": "University of Lorraine",
+            "desc": "Field: Superconducting Electric Aircraft"
+          }
+        ]
+      }
+    },
+    "news": {
+      "company": {
+        "title": "Company News",
+        "content": "Latest news, industry dynamics, and technological advancements."
+      },
+      "downloads": {
+        "title": "Downloads",
+        "content": "Downloads"
+      }
+    },
+    "contact": {
+      "postdoc": {
+        "title": "Postdoctoral Station",
+        "content": "The Shanghai Superconductor Research Institute offers postdoctoral positions for outstanding researchers in the field of superconducting materials and applications. We welcome aspiring individuals to join our team."
+      }
+    }
+  }
+}

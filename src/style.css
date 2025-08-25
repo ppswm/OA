@@ -1,0 +1,29 @@
+
+
+/* 自定义滚动条样式 */
+body::-webkit-scrollbar,
+#app::-webkit-scrollbar,
+html::-webkit-scrollbar {
+  width: 8px; /* 滚动条宽度 */
+  height: 8px; /* 滚动条高度，主要用于水平滚动条 */
+}
+
+body::-webkit-scrollbar-track,
+#app::-webkit-scrollbar-track,
+html::-webkit-scrollbar-track {
+  background: #f1f1f1; /* 滚动条轨道背景色 */
+  border-radius: 10px;
+}
+
+body::-webkit-scrollbar-thumb,
+#app::-webkit-scrollbar-thumb,
+html::-webkit-scrollbar-thumb {
+  background: #c1c1c1; /* 滚动条滑块颜色 */
+  border-radius: 10px;
+}
+
+body::-webkit-scrollbar-thumb:hover,
+#app::-webkit-scrollbar-thumb:hover,
+html::-webkit-scrollbar-thumb:hover {
+  background: #a1a1a1; /* 鼠标悬停时滚动条滑块颜色 */
+}

@@ -1,0 +1,234 @@
+// 内容块通用样式
+// 适用于文字图片交替排列的内容页面布局
+
+// 页面标题样式
+.page-title {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #333;
+}
+
+// 内容区基础样式
+.content-section {
+
+
+  // 图片区域特殊样式
+  &.image-section {
+    margin: 0;
+  }
+
+  // 文字块样式
+  .text-block {
+    line-height: 1.8;
+    font-size: 16px;
+    color: #333;
+    html[lang="zh-CN"] & {
+      text-indent: 2em;
+    }
+    font-weight: 300;
+    p {
+      margin-bottom: 5px;
+      text-align: left;
+      html[lang="zh-CN"] & {
+        text-align: justify;
+      }
+    }
+  }
+  
+  // 图片容器样式
+  .image-container {
+    text-align: center;
+    width: 100%;
+    
+    img {
+      max-width: 100%;
+      width: 60%;
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+  }
+}
+
+// 文字图片组合的多种布局方式
+// 1. 左文右图
+.text-image-flex {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  
+  .text-block {
+    flex: 1;
+    text-indent: 2em;
+  }
+  
+  .image-container {
+    flex: 1;
+  }
+}
+
+// 2. 右文左图
+.image-text-flex {
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: center;
+  gap: 40px;
+  
+  .text-block {
+    flex: 1;
+  }
+  
+  .image-container {
+    flex: 1;
+  }
+}
+
+// 3. 文字和图片上下排列的内容块
+.vertical-content-block {
+  .text-block {
+    margin-bottom: 30px;
+  }
+}
+
+// 新增：应用场景页面专用样式
+// 区块标题
+.section-header {
+  margin-bottom: 30px;
+  
+  .section-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 15px;
+    position: relative;
+    padding-left: 15px;
+    
+    &::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 8px;
+      height: 18px;
+      width: 5px;
+      background-color: #1890ff;
+      border-radius: 3px;
+    }
+  }
+  
+  .section-subtitle {
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 10px;
+  }
+}
+
+// 应用案例样式
+.applications-list {
+  margin-top: 30px;
+  
+  .application-item {
+    margin-bottom: 50px;
+    background-color: rgba(255, 255, 255, 0.6);
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    
+    &:last-child {
+      margin-bottom: 0;
+    }
+    
+    .app-title {
+      font-size: 20px;
+      font-weight: bold;
+      color: #333;
+      margin-bottom: 20px;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 10px;
+    }
+    
+    .app-content {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      
+      .app-text {
+        flex: 1;
+        min-width: 300px;
+        line-height: 1.8;
+        
+        p {
+          margin-bottom: 10px;
+          text-align: left;
+          html[lang="zh-CN"] & {
+            text-indent: 2em;
+            text-align: justify;
+          }
+        }
+      }
+      
+      .app-image {
+        flex: 1;
+        min-width: 300px;
+        text-align: center;
+        
+        img {
+          max-width: 100%;
+          border-radius: 8px;
+          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+      }
+    }
+  }
+}
+
+// 文本强调样式
+.text-highlight {
+  font-weight: bold;
+  color: #1890ff;
+}
+
+// 装饰分隔线
+.decorative-divider {
+  height: 1px;
+  background: linear-gradient(to right, transparent, #ddd, transparent);
+  margin: 40px 0;
+}
+
+// 响应式设计
+@media screen and (max-width: 768px) {
+  .page-title {
+    font-size: 24px;
+  }
+  
+  .text-image-flex,
+  .image-text-flex {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .content-section {
+    margin-bottom: 40px;
+    
+    &.image-section {
+      margin: 40px 0;
+    }
+  }
+  
+  .section-header .section-title {
+    font-size: 22px;
+  }
+  
+  .applications-list .application-item {
+    padding: 20px;
+    
+    .app-title {
+      font-size: 18px;
+    }
+    
+    .app-content {
+      flex-direction: column;
+      gap: 20px;
+    }
+  }
+} 

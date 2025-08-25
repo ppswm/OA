@@ -1,0 +1,58 @@
+// 页面容器基础样式
+.page-container {
+  padding: 0px 30px 40px 220px;
+  max-width: 1400px;
+  margin: 0 auto;
+  max-height: calc(100vh - 150px); // 减去header高度
+  overflow-y: scroll; // 确保垂直滚动条总是存在，并且其区域可以响应滚动
+  .content {
+    margin-top: 20px;
+  }
+}
+
+// 布局容器基础样式
+.layout-container {
+  padding: 80px 40px 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+  max-height: calc(100vh - 150px); // 减去header高度
+
+  display: flex;
+  gap: 40px;
+
+  .sidebar {
+    width: 280px;
+    flex-shrink: 0;
+    
+  }
+
+  .content {
+    flex: 1;
+    min-width: 0;
+  }
+}
+
+// 响应式调整
+@media screen and (max-width: 768px) {
+  .page-container {
+    padding: 0px 20px 20px;
+    text-align: center; // 移动端内容居中
+  }
+
+  .layout-container {
+    padding: 80px 20px 20px; // 调整padding，为移动端header留出空间
+    flex-direction: column;
+    gap: 20px;
+    align-items: center; // 内容居中
+
+    .sidebar {
+      display: none; // 移动端隐藏sidebar
+    }
+
+    .content {
+      width: 100%;
+      max-width: 800px; // 限制最大宽度，保持良好的阅读体验
+      text-align: center; // 文本居中
+    }
+  }
+} 

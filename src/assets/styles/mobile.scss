@@ -1,0 +1,94 @@
+// 移动端专用样式优化
+@media screen and (max-width: 768px) {
+  
+  // 通用移动端页面样式
+  .mobile-page-wrapper {
+    padding-top: 60px; // 为移动端header留出空间
+    min-height: calc(100vh - 60px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  // 移动端内容容器
+  .mobile-content-container {
+    width: 100%;
+    max-width: 800px;
+    padding: 20px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  // 移动端标题样式
+  .mobile-title {
+    font-size: 24px !important;
+    margin-bottom: 20px !important;
+    text-align: center;
+  }
+
+  // 移动端段落样式
+  .mobile-paragraph {
+    font-size: 16px !important;
+    line-height: 1.6 !important;
+    text-align: center;
+    margin-bottom: 15px !important;
+  }
+
+  // 移动端卡片样式
+  .mobile-card {
+    margin: 10px 0 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1) !important;
+  }
+
+  // 移动端按钮样式
+  .mobile-button {
+    width: 100% !important;
+    max-width: 300px !important;
+    margin: 10px auto !important;
+    display: block !important;
+  }
+
+  // 移动端表格响应式
+  .mobile-table {
+    overflow-x: auto;
+    
+    table {
+      min-width: 600px;
+      font-size: 14px;
+    }
+  }
+
+  // 移动端图片响应式
+  .mobile-image {
+    width: 100% !important;
+    height: auto !important;
+    max-width: 400px !important;
+    margin: 10px auto !important;
+    display: block !important;
+    border-radius: 8px;
+  }
+
+  // 移动端列表样式
+  .mobile-list {
+    text-align: left;
+    max-width: 600px;
+    margin: 0 auto;
+    
+    li {
+      margin-bottom: 8px;
+      padding-left: 10px;
+    }
+  }
+
+  // 隐藏桌面端专用元素
+  .desktop-only {
+    display: none !important;
+  }
+
+  // 显示移动端专用元素
+  .mobile-only {
+    display: block !important;
+  }
+} 

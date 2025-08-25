@@ -1,0 +1,387 @@
+{
+  "header": {
+    "home": "首页",
+    "company": {
+      "title": "关于公司",
+      "dream": "愿景和使命",
+      "events": "公司大事记",
+      "partners": "合作伙伴",
+      "honors": "荣誉资质",
+      "structure": {
+        "title": "下设机构",
+        "center": "上海超导材料及系统工程技术研究中心",
+        "lab": "上海市高温超导材料与应用技术重点实验室",
+        "tech": "合肥埃聚磁性科技有限公司",
+        "materials": "合肥上超材料科技有限公司"
+      }
+    },
+    "applications": {
+      "title": "应用场景",
+      "magnetic": "磁体应用",
+      "nuclear": "可控核聚变",
+      "power": "超导电力"
+    },
+    "products": {
+      "title": "产品与技术服务",
+      "tape": "第二代高温超导带材",
+      "performance": "带材性能介绍",
+      "advantages": {
+        "title": "核心优势",
+        "tech": "技术、工艺",
+        "equipment": "自主装备",
+        "quality": "质量控制",
+        "support": "交付能力"
+      },
+      "service": "技术服务"
+    },
+    "news": {
+      "title": "公司动态",
+      "company": "公司新闻",
+      "downloads": "资料下载"
+    },
+    "contact": {
+      "title": "联系我们",
+      "recruit": "招聘",
+      "postdoc": "博士后分站",
+      "info": "联系方式"
+    }
+  },
+  "buttons": {
+    "language": "EN",
+    "search": "搜索"
+  },
+  "home": {
+    "accordion": {
+      "items": {
+        "company": {
+          "title": "关于公司",
+          "content": "上海超导是一家专注于高温超导材料的研发、生产和销售的高新技术企业。上海超导致力于成为全球超导领域的领跑者，目前已成长为全球第二代高温超导材料的核心供应商之一。"
+        },
+        "products": {
+          "title": "应用场景",
+          "content": "公司核心业务涵盖高温超导带材及相关技术服务，产品广泛应用于可控核聚变、超导电力、高场磁体等前沿科技领域。"
+        },
+        "applications": {
+          "title": "产品与技术服务",
+          "content": "公司主要产品为第二代高温超导带材，突破了上、中、下游产业链、同时为客户提供全套优质产品，是国际上能够批量年产并销售千公里以上高温超导带材的生产商之一。"
+        },
+        "news": {
+          "title": "公司动态",
+          "content": "公司新闻、行业动态、技术进展等最新资讯。"
+        },
+        "contact": {
+          "title": "联系我们",
+          "content": "联系我们获取更多信息。"
+        }
+      }
+    },
+    "company": {
+      "items": {
+        "introduction": {
+          "title": "公司介绍",
+          "content": ""
+        },
+        "dream": {
+          "title": "愿景和使命",
+          "content": ""
+        },
+        "chronicle": {
+          "title": "公司大事记",
+          "content": ""
+        },
+        "partners": {
+          "title": "合作伙伴",
+          "content": ""
+        },
+        "honors": {
+          "title": "荣誉资质",
+          "content": ""
+        },
+        "structure": {
+          "title": "下设机构",
+          "content": ""
+        }
+      }
+    },
+    "contactinfo": {
+      "title": "联系我们",
+      "address": "地址：上海市浦东新区康威路781号",
+      "phone": "电话：(总机) 021-50817399 (市场营销部) 021-64056173",
+      "email": "邮箱：",
+      "sales": "(销售) sales@shsctec.com",
+      "hr": "(招聘) hr@shsctec.com",
+      "inquiry": "(咨询) inquiry@shsctec.com",
+      "inspection": "(反商业贿赂) inspection@shsctec.com"
+    }
+  },
+  "search": {
+    "title": "站内搜索",
+    "placeholder": "请输入搜索关键词...",
+    "loading": "正在搜索...",
+    "noResults": "没有找到相关内容",
+    "button": "搜索"
+  },
+  "pages": {
+    "company": {
+      "dream": {
+        "title": "愿景和使命",
+        "titledetail": "公司愿景：\"生产一种产品，推动一种进步；释放一种能量，改变一次世界\"",
+        "content": "在上海超导科技股份有限公司一楼洁净车间入口，展示着公司的愿景；而愿景的前半句已放大为醒目的标语，一进厂区就能看到。总裁朱佳敏博士深入解读了\"公司愿景\"：\"在电力领域，凭借高温超导无电阻的特性，已有超导电缆、限流器等民用实用型装备投入运营，公司愿景的前半句已经开始落地；同时，在高温超导材料的加持下，紧凑型核聚变的研发也取得了较为显著的进展，众多发达国家和地区的科研机构和商业公司正在逐步推动实现改变世界的愿景。我们期盼早日实现这一愿景，让公司愿景的后半句也成为厂区内的大标语。\"年仅37岁的朱佳敏博士是公司的1号员工，完整经历了上海超导从实验室逐步走向工业化的全过程，在上海超导公司，有数十位年轻且拥有十多年从业经验的高素质人才。年轻的团队、扎实的技术、领先的产品力，是公司在全球高温超导行业立足的基础。\n  ---2010年，上海市将\"高温超导\"定位为战略新兴产业，这一战略决策开启了上海市在全球高温超导领域产业的领先性征程，不仅在电力领域上具备完整的产业链，在核聚变这样的未来战略产业也涌现出领先的商业公司。2024年11月15日，上海市经信委、发改委、教委、科委发布了《上海市促进新材料产业高质量发展实施方案（2025-2027年）》，高温超导重要领域应用的政策推动力再度加磅，整个产业已经从0-1开始了1-10、10-100的加速阶段。\n  ---成立于2011年的上海超导，国内市场占有率80%以上，是多项\"全球首个\"超导应用项目的核心供应商及独家供货商。目前，公司年产量与销量均已超过千公里，下游涵盖可控核聚变、超导电力、高场磁体等多个尖端应用领域。 \n  ---在前13年的发展历程中，上海超导获得了上海市委市政府的大力支持，成功孵化和投资了100多家科创板企业的上海市国有核心投资平台——上海科技创业投资公司是公司的重要股东，自2022年开始，更多的产业投资者成为上海超导的新股东，包括精达股份、申能集团等，进一步完善了公司的治理结构。\n  ---上海超导深度参与的多项\"全球首个\"项目包括美国CFS公司大口径20T强磁场磁体、国内首条10千伏三相同轴高温交流超导电缆、国内首条35千伏公里级高温超导电缆、国际首台MW级超导感应加热装置、电动磁悬浮列车、32.35T全超导磁体、26.8T全REBCO高温超导磁体、能量奇点洪荒-70等，获得了国内外客户的高度认可。这些应用/示范项目的成功落地，发挥了示范引领作用，同时也为上海超导进一步拓宽国内外市场打下基础。\n\n  ---上海超导的第一轮扩产始于2022底年、已于2024年第3季度成功运行，目前产能已位居全球前列；在第一轮扩产成功的基础上，公司已开启第二轮扩产。现阶段，公司产品供不应求，特别是在全球基于高温超导磁体的紧凑型核聚变研发加速的背景下，稳定批量提供高端产品、承担各战略研发项目的材料支撑已成为公司24小时连续生产的任务目标。\n  ---继往开来，行业的第一小步已经跨出，在下游应用领域专业团队的艰苦努力下，用高温超导材料\"改变一次世界\"的愿景或许即将实现。\n\n  ",
+        "other": {
+          "picture": {
+            "url": "/images/test2.png",
+            "alt": "公司愿景"
+          }
+        }
+      },
+      "introduction": {
+        "title": "公司介绍",
+        "content": "上海超导科技股份有限公司（简称\"上海超导\"）是一家专注于高温超导材料的研发、生产和销售的高新技术企业。公司核心业务涵盖高温超导带材及相关技术服务，产品广泛应用于可控核聚变、超导电力、高场磁体等前沿科技领域。上海超导致力于成为全球超导领域的领跑者，凭借卓越的产品性能、高性价比及全方位的技术服务，历经多年深耕与发展，目前已成长为全球第二代高温超导材料的核心供应商之一、年产量及销量均超过千公里。\n---经国内权威机构鉴定，公司\"第二代高温超导带材整体达到国际同类产品的先进水平，其中低温强场特性、超导低阻接头、光纤内嵌超导带材及监测技术达到了国际领先水平\"；多家国际权威机构评估，公司带材产品性能指标均居全球前20%，性价比超过国内外同类产品。\n---上海超导紧密围绕国家战略，瞄准超导应用领域市场需求，始终坚持产品研发与技术创新。公司先后承担了\"国家重点研发计划\"、\"上海市科委重大专项\"等多项国家和上海市科技攻关项目，并荣获上海市战略新兴产业专项支持，形成了科研-量产-品控-技术服务一体化的全流程业务体系。公司系国家级专精特新\"小巨人\"企业、上海市科技\"小巨人\"培育企业、上海市\"专精特新\"中小企业、\"上海市认定企业技术中心\"、\"上海市专利工作试点企业\"、\"浦东新区企业博士后科研工作站\"，建有\"上海市高温超导材料与应用技术重点实验室\"、\"上海超导材料及系统工程技术研究中心\"；同时致力于新技术的突破与创新，目前已获得70多项自主知识产权授权，参与了1项国际标准的修订（是国内参与该循环比对实验的唯一机构），也是2项国家标准制定的牵头单位和2项国家标准制定的参与单位，已荣获中国有色金属工业科学技术奖一等奖、中国电工技术学会科技进步奖一等奖、中国电力科学技术奖一等奖等荣誉。\n---凭借卓越的产品性能与优质的服务，上海超导已拥有稳定多元化的优质客户群，为全球180多家单位提供产品与服务。目前公司已与南方电网、国家电网、中科院等离子体所、中科院电工所、美国MIT、德国KIT、美国CFS公司、英国TE公司、新西兰RRI研究所、能量奇点、联创超导等国内外企业及科研机构建立了紧密的合作关系。未来，上海超导将继续秉持科技创新的核心理念，深耕国内市场、积极开拓国外市场，深化国际合作、拓宽应用领域，进一步推动超导技术的商业化进程，为构建超导科技新纪元贡献力量。\n"
+      },
+      "partners": {
+        "title": "合作伙伴",
+        "subtitle": "强强联手，共同推动高温超导行业发展",
+        "content": [
+          {
+            "url": "/images/partners/中国科学院合肥物质科学研究院.jpg",
+            "alt": "中国科学院合肥物质科学研究院",
+            "altdetail": "中国科学院合肥物质科学研究院",
+            "desc": "领域：超导磁体、超导技术"
+          },
+          {
+            "url": "/images/partners/中国科学院电工研究所.jpg",
+            "alt": "中国科学院电工研究所",
+            "altdetail": "中国科学院电工研究所",
+            "desc": "领域：超导磁体、超导技术"
+          },
+          {
+            "url": "/images/partners/南方电网.jpg",
+            "alt": "南方电网",
+            "altdetail": "南方电网",
+            "desc": "领域：超导同步调相机，超导变压器"
+          },
+          {
+            "url": "/images/partners/能量奇点.jpg",
+            "alt": "能量奇点",
+            "altdetail": "能量奇点",
+            "desc": "领域：可控核聚变装置"
+          },
+          {
+            "url": "/images/partners/MIT.jpg",
+            "alt": "MIT",
+            "altdetail": "MIT",
+            "desc": "领域：可控核聚变磁体"
+          },
+          {
+            "url": "/images/partners/KIT.jpg",
+            "alt": "KIT",
+            "altdetail": "KIT",
+            "desc": "领域：超导磁体、CORC"
+          },
+          {
+            "url": "/images/partners/CFS.jpg",
+            "alt": "CFS",
+            "altdetail": "CFS",
+            "desc": "领域：可控核聚变"
+          },
+          {
+            "url": "/images/partners/Tokamak Energy.jpg",
+            "alt": "Tokamak Energy",
+            "altdetail": "Tokamak Energy",
+            "desc": "领域：可控核聚变"
+          },
+          {
+            "url": "/images/partners/江西联创光电超导应用有限公司.jpg",
+            "alt": "江西联创光电超导应用有限公司",
+            "altdetail": "江西联创光电超导应用有限公司",
+            "desc": "领域：超导感应加热"
+          },
+          {
+            "url": "/images/partners/上海电缆研究所有限公司.jpg",
+            "alt": "上海电缆研究所有限公司",
+            "altdetail": "上海电缆研究所有限公司",
+            "desc": "领域：超导电缆"
+          },
+          {
+            "url": "/images/partners/National MagLab.jpg",
+            "alt": "National MagLab",
+            "altdetail": "National MagLab",
+            "desc": "领域：高场磁体、聚变磁体"
+          },
+          {
+            "url": "/images/partners/CERN.jpg",
+            "alt": "CERN",
+            "altdetail": "CERN",
+            "desc": "领域：电流引线，超导磁体"
+          },
+          {
+            "url": "/images/partners/PPPL.jpg",
+            "alt": "PPPL",
+            "altdetail": "PPPL",
+            "desc": "领域：可控核聚变"
+          },
+          {
+            "url": "/images/partners/RRI.jpg",
+            "alt": "RRI",
+            "altdetail": "RRI",
+            "desc": "领域：超导磁体"
+          },
+          {
+            "url": "/images/partners/CEA.jpg",
+            "alt": "CEA",
+            "altdetail": "CEA",
+            "desc": "领域：超导磁体,CORC"
+          },
+          {
+            "url": "/images/partners/中车长春轨道客车股份有限公司.jpg",
+            "alt": "中车长春轨道客车股份有限公司",
+            "altdetail": "中车长春轨道客车股份有限公司",
+            "desc": "领域: 超导磁悬浮"
+          },
+          {
+            "url": "/images/partners/University of Cambridge.jpg",
+            "alt": "University of Cambridge",
+            "altdetail": "University of Cambridge",
+            "desc": "领域: MRI，超导磁体"
+          },
+          {
+            "url": "/images/partners/中国电力科学研究院有限公司.jpg",
+            "alt": "中国电力科学研究院有限公司",
+            "altdetail": "中国电力科学研究院有限公司",
+            "desc": "领域: 超导限流器"
+          },
+          {
+            "url": "/images/partners/中天集团上海超导技术有限公司.jpg",
+            "alt": "中天集团上海超导技术有限公司",
+            "altdetail": "中天集团上海超导技术有限公司",
+            "desc": "领域: 超导电缆"
+          },
+          {
+            "url": "/images/partners/清华大学.jpg",
+            "alt": "清华大学",
+            "altdetail": "清华大学",
+            "desc": "领域: 超导磁体"
+          },
+          {
+            "url": "/images/partners/中国科学院高能物理研究所.jpg",
+            "alt": "中国科学院高能物理研究所",
+            "altdetail": "中国科学院高能物理研究所",
+            "desc": "领域: 低温导体"
+          },
+          {
+            "url": "/images/partners/上海交通大学.jpg",
+            "alt": "上海交通大学",
+            "altdetail": "上海交通大学",
+            "desc": "领域: 超导磁悬浮、CORC"
+          },
+          {
+            "url": "/images/partners/中国科学院近代物理研究所.jpg",
+            "alt": "中国科学院近代物理研究所",
+            "altdetail": "中国科学院近代物理研究所",
+            "desc": "领域: 超导磁体"
+          },
+          {
+            "url": "/images/partners/陕西星环聚能科技有限公司.jpg",
+            "alt": "陕西星环聚能科技有限公司",
+            "altdetail": "陕西星环聚能科技有限公司",
+            "desc": "领域: 可控核聚变"
+          },
+          {
+            "url": "/images/partners/北京交通大学.jpg",
+            "alt": "北京交通大学",
+            "altdetail": "北京交通大学",
+            "desc": "领域: 超导电缆、超导限流器"
+          },
+          {
+            "url": "/images/partners/CNRS.jpg",
+            "alt": "CNRS",
+            "altdetail": "CNRS",
+            "desc": "领域: 超导磁体"
+          },
+          {
+            "url": "/images/partners/PSI.jpg",
+            "alt": "PSI",
+            "altdetail": "PSI",
+            "desc": "领域: 可控核聚变"
+          },
+          {
+            "url": "/images/partners/ACT.jpg",
+            "alt": "ACT",
+            "altdetail": "ACT",
+            "desc": "领域: CORC"
+          },
+          {
+            "url": "/images/partners/ENEA.jpg",
+            "alt": "ENEA",
+            "altdetail": "ENEA",
+            "desc": "领域: 超导磁体"
+          },
+          {
+            "url": "/images/partners/西南交通大学.jpg",
+            "alt": "西南交通大学",
+            "altdetail": "西南交通大学",
+            "desc": "领域: 超导磁体"
+          },
+          {
+            "url": "/images/partners/华中科技大学.jpg",
+            "alt": "华中科技大学",
+            "altdetail": "华中科技大学",
+            "desc": "领域: 超导磁体"
+          },
+          {
+            "url": "/images/partners/Airbus.jpg",
+            "alt": "Airbus",
+            "altdetail": "Airbus",
+            "desc": "领域: 超导电动飞机"
+          },
+          {
+            "url": "/images/partners/VEIR.jpg",
+            "alt": "VEIR",
+            "altdetail": "VEIR",
+            "desc": "领域: 超导电缆"
+          },
+          {
+            "url": "/images/partners/Supergrid.jpg",
+            "alt": "Supergrid",
+            "altdetail": "Supergrid",
+            "desc": "领域: 超导限流器"
+          },
+          {
+            "url": "/images/partners/上海翌曦科技发展有限公司.jpg",
+            "alt": "上海翌曦科技发展有限公司",
+            "altdetail": "上海翌曦科技发展有限公司",
+            "desc": "领域: 超导磁体"
+          },
+          {
+            "url": "/images/partners/Renaissance Fusion.jpg",
+            "alt": "Renaissance Fusion",
+            "altdetail": "Renaissance Fusion",
+            "desc": "领域: 可控核聚变"
+          },
+          {
+            "url": "/images/partners/University of Lorraine.jpg",
+            "alt": "University of Lorraine",
+            "altdetail": "University of Lorraine",
+            "desc": "领域: 超导电动飞机"
+          }
+        ]
+      }
+    },
+    "news": {
+      "company": {
+        "title": "公司动态",
+        "content": "公司新闻、行业动态、技术进展等最新资讯。"
+      },
+      "downloads": {
+        "title": "资料下载",
+        "content": "资料下载"
+      }
+    },
+    "contact": {
+      "postdoc": {
+        "title": "博士后分站",
+        "content": "上海超导体研究所为超导材料与应用领域的优秀研究人员提供博士后岗位，欢迎有志之士加入我们的团队。"
+      }
+    }
+  }
+}
